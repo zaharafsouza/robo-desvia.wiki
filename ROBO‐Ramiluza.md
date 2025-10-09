@@ -71,7 +71,7 @@ o comum ele não é no meio na simulação real, ele vai ser no canto 1 ou 2
 
 ## ✅ Dificuldades Enfrentadas e Superadas
 
-### 1. 🔥 Soldado
+### 1. 🔥 Solda
 - **Dificuldade:** Controlar a temperatura do ferro e aplicar a quantidade certa de estanho sem causar curtos-circuitos.  
 - **Solução:** Aprendemos a aquecer corretamente os componentes antes da solda e usar a quantidade ideal de material.
 
