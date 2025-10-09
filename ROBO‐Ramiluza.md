@@ -104,3 +104,5 @@ o comum ele não é no meio na simulação real, ele vai ser no canto 1 ou 2
 ## 🎉 Superamos Tudo!
 Apesar dos desafios, conseguimos superar todas as dificuldades com **paciência, aprendizado e trabalho em equipe**.  
 Agora temos **mais confiança e habilidade** para enfrentar novos projetos com segurança e precisão! 🚀
+
+https://github.com/user-attachments/assets/e50a128d-5ecc-4267-9e53-3743fa60d49c
